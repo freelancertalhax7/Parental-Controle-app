@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A dual-mode utility featuring a fully functional calculator facade and a comprehensive Parental Control and Screen Time Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
